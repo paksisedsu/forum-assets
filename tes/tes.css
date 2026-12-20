@@ -1,3 +1,72 @@
-.myspace-header .nav-logo {
+html body {
+  padding-bottom: 5px !important;
+  margin-bottom: 5px !important;
+}
+
+div#popup-backdrop {
+   display: none !important;
+  }
+#footer-music-bar {
+  opacity: 0 !important;
+  pointer-events: none !important;
+  height: 0 !important;
+  min-height: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  overflow: hidden !important;
+  transform: translateY(200%) !important;
+}
+.profile-playlist-widget {
+    display: none !important;
+}
+footer ul.links {
+  display: none;
+} 
+#search {
+  display: none !important;
+  }
+
+  #logo {
   display: none !important;
 }
+
+.fr-christmas-logo {
+  display: inline-block !important;
+  width: 119px !important;  /* match your logo width */
+  height: 63px !important;  /* match your logo height */
+  background: url("https://cdn.jsdelivr.net/gh/paksisedsu/forum-assets/tes/logo.png") no-repeat left center / contain !important;
+  margin-left:10px;
+}
+.general-about .profile-pic img {
+max-height: none !important;
+max-width:200px !important; 
+}
+.profile-pic .pfp-fallback {
+  width: 235px !important;
+  height: auto;
+  aspect-ratio: 3/4 !important;
+}
+.profile .mood {
+display: none !important;
+}
+.blog-preview  {
+display: none !important;
+}
+div#fr-contact.contact {
+  margin: 120px 0 0;
+}
+
+@media (max-width: 768px) {
+div#fr-contact.contact
+	{
+      margin: 65px 0 0;
+		}
+div.col.right {
+  margin: -27px 0 0;
+  }
+.fr-christmas-logo {
+  width: 100px !important; 
+  background: url("https://cdn.jsdelivr.net/gh/paksisedsu/forum-assets/tes/logo.png") no-repeat left center / contain !important;
+  margin-left:12px;
+	}  
+}  
